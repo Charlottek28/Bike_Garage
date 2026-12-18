@@ -1,0 +1,5 @@
+# Never commit manual data or secrets
+*.bike.json
+*.pdf
+.env
+.DS_Store
